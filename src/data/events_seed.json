@@ -1,0 +1,83 @@
+[
+  {
+    "id": "spot_fukuoka_tower",
+    "type": "sight",
+    "name": "福岡タワー",
+    "duration": 60,
+    "budget": 800,
+    "tags": ["絶景", "定番", "写真"],
+    "description": "福岡市街や海を一望できるタワー。展望室からの景色が素晴らしい。"
+  },
+  {
+    "id": "spot_ouhori_park",
+    "type": "sight",
+    "name": "大濠公園",
+    "duration": 90,
+    "budget": 0,
+    "tags": ["自然", "散歩", "リラックス"],
+    "description": "福岡市民の憩いの場。大きな池の周りを散歩しながらリフレッシュ。"
+  },
+  {
+    "id": "spot_dazaifu",
+    "type": "sight",
+    "name": "太宰府天満宮",
+    "duration": 120,
+    "budget": 500,
+    "tags": ["歴史", "学問", "定番"],
+    "description": "学問の神様を祀る全国天満宮の総本宮。参道の梅ヶ枝餅もおすすめ。"
+  },
+  {
+    "id": "cafe_fukuoka_1",
+    "type": "cafe",
+    "name": "FUK COFFEE",
+    "duration": 45,
+    "budget": 1000,
+    "tags": ["休憩", "カフェ", "おしゃれ"],
+    "description": "旅行をテーマにしたおしゃれなカフェ。飛行機のアートが描かれたラテが人気。"
+  },
+  {
+    "id": "lunch_hakata_ramen",
+    "type": "lunch",
+    "name": "博多ラーメン (一蘭/ShinShin等)",
+    "duration": 60,
+    "budget": 1200,
+    "tags": ["ご当地グルメ", "昼食"],
+    "description": "豚骨スープと極細麺が特徴の博多ラーメン。定番ランチ。"
+  },
+  {
+    "id": "dinner_yatai",
+    "type": "dinner",
+    "name": "中洲の屋台",
+    "duration": 120,
+    "budget": 3000,
+    "tags": ["ご当地グルメ", "夕食", "お酒"],
+    "description": "博多の夜の代名詞。おでん、焼き鳥、ラーメンなど様々な屋台飯を楽しめる。"
+  },
+  {
+    "id": "event_teamlab_forest",
+    "type": "event",
+    "name": "チームラボフォレスト 福岡",
+    "duration": 90,
+    "budget": 2200,
+    "tags": ["アート", "屋内", "体験"],
+    "description": "新しいテクノロジーを使った没入型のアート空間。写真映え間違いなし。"
+  },
+  {
+    "id": "spot_mojiko",
+    "type": "sight",
+    "name": "門司港レトロ",
+    "duration": 150,
+    "budget": 0,
+    "tags": ["歴史", "風景", "散策"],
+    "description": "大正レトロな洋館が立ち並ぶ港町。焼きカレーが名物。"
+  },
+  {
+    "id": "cafe_mojiko_1",
+    "type": "cafe",
+    "name": "門司港レトロ展望室カフェ",
+    "duration": 45,
+    "budget": 800,
+    "tags": ["休憩", "絶景", "カフェ"],
+    "description": "関門海峡を見下ろしながらゆったりとお茶ができるカフェ。"
+  }
+]

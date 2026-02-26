@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/spots/route": "/api/spots",
+  "/api/test/route": "/api/test",
+  "/api/transport/route": "/api/transport",
+  "/favicon.ico/route": "/favicon.ico",
+  "/itinerary/page": "/itinerary",
+  "/local/page": "/local",
+  "/page": "/",
+  "/transport/page": "/transport"
+}

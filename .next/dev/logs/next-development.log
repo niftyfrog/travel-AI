@@ -1,0 +1,517 @@
+[00:00:01.893] Server  LOG     ✓ Ready in 1366ms
+[00:00:02.880] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[00:00:02.881] Server  LOG     [API SPOT] Params: query=福岡, type=sight
+[00:00:02.887] Server  ERROR   (node:50281) Warning: Setting the NODE_TLS_REJECT_UNAUTHORIZED environment variable to '0' makes TLS connections and HTTPS requests insecure by disabling certificate verification.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[00:00:04.040] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[00:00:04.040] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[00:00:04.041] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[00:00:04.888] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:00:04.888] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:00:04.888] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:00:12.645] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:00:12.645] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:00:12.646] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:00:26.986] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[00:00:26.986] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[00:00:26.987] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[00:01:06.115] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[00:01:06.115] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[00:01:06.115] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[00:03:02.712] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[00:03:02.713] Server  LOG     [API SPOT] Params: query=福岡, type=sight
+[00:03:03.534] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[00:03:03.534] Server  LOG     [API SPOT] Params: query=福岡, type=sight
+[00:03:04.037] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[00:03:04.038] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[00:03:04.038] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[00:03:04.589] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[00:03:04.589] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[00:03:04.589] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[00:03:04.878] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:03:04.878] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:03:04.878] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:03:05.136] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:03:05.136] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:03:05.137] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:03:08.303] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=event
+[00:03:08.303] Server  LOG     [API SPOT] Params: query=福岡, type=event
+[00:04:06.070] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC&type=wish
+[00:04:06.070] Server  LOG     [API SPOT] Params: query=福岡タワー, type=wish
+[00:04:06.731] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1%E3%82%BF%E3%83%AF%E3%83%BC&type=wish
+[00:04:06.731] Server  LOG     [API SPOT] Params: query=福岡タワー, type=wish
+[00:04:07.231] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[00:04:07.231] Server  LOG     [API SPOT] Params: query=福岡, type=sight
+[00:04:07.907] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[00:04:07.908] Server  LOG     [API SPOT] Params: query=福岡, type=sight
+[00:04:08.407] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[00:04:08.408] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[00:04:08.408] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[00:04:08.906] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[00:04:08.907] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[00:04:08.908] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[00:04:09.234] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:04:09.234] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:04:09.234] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:04:09.452] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:04:09.452] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:04:09.452] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:13:04.465] Server  LOG     ✓ Compiled in 284ms
+[00:14:00.411] Server  LOG     ✓ Compiled in 98ms
+[00:14:56.465] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[00:14:56.466] Server  LOG     [API SPOT] Params: query=福岡, type=sight
+[00:14:57.303] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[00:14:57.303] Server  LOG     [API SPOT] Params: query=福岡, type=sight
+[00:14:57.803] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[00:14:57.804] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[00:14:57.804] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[00:14:58.590] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:14:58.591] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:14:58.591] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:14:58.733] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[00:14:58.734] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[00:14:58.736] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[00:14:59.284] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:14:59.285] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:14:59.285] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:16:35.124] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:16:35.124] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:16:35.124] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:16:42.669] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:16:42.669] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:16:42.670] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:16:44.001] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:16:44.002] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:16:44.002] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:23:10.447] Server  LOG     ✓ Compiled in 325ms
+[00:23:26.687] Server  LOG     ✓ Compiled in 54ms
+[00:24:25.576] Server  LOG     ✓ Compiled in 55ms
+[00:25:22.074] Server  LOG     ✓ Compiled in 330ms
+[00:27:04.980] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[00:27:04.980] Server  LOG     [API SPOT] Params: query=福岡, type=sight
+[00:27:05.820] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[00:27:05.820] Server  LOG     [API SPOT] Params: query=福岡, type=sight
+[00:27:06.319] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[00:27:06.319] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[00:27:06.320] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[00:27:06.805] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[00:27:06.805] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[00:27:06.805] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[00:27:07.060] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:27:07.060] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:27:07.060] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:27:07.353] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:27:07.353] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:27:07.354] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:27:08.663] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:27:08.663] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:27:08.663] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:27:08.712] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:27:08.712] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:27:08.713] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:27:20.966] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:27:20.967] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:27:20.967] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:27:21.177] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[00:27:21.177] Server  LOG     [API SPOT] Params: query=福岡, type=lunch
+[00:27:21.177] Server  LOG     [API] HotPepper: keyword=福岡 ランチ
+[00:27:42.627] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=dinner
+[00:27:42.627] Server  LOG     [API SPOT] Params: query=福岡, type=dinner
+[00:27:42.627] Server  LOG     [API] HotPepper: keyword=福岡 ディナー
+[00:27:42.931] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=dinner
+[00:27:42.931] Server  LOG     [API SPOT] Params: query=福岡, type=dinner
+[00:27:42.931] Server  LOG     [API] HotPepper: keyword=福岡 ディナー
+[01:22:47.663] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[01:22:47.667] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[01:22:47.668] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[01:22:48.001] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[01:22:48.001] Server  LOG     [API SPOT] Params: query=福岡, type=cafe
+[01:22:48.002] Server  LOG     [API] HotPepper: keyword=福岡 カフェ
+[01:29:49.110] Server  LOG     ✓ Compiled in 308ms
+[01:29:49.595] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[01:29:49.596] Server  LOG     [API SPOT] Params: query=福岡, type=cafe, genreCode=
+[01:29:49.596] Server  LOG     [API] HotPepper: keyword=福岡 カフェ, genre=G014
+[01:29:57.327] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe&genreCode=G006
+[01:29:57.328] Server  LOG     [API SPOT] Params: query=福岡, type=cafe, genreCode=G006
+[01:29:57.328] Server  LOG     [API] HotPepper: keyword=福岡 カフェ, genre=G006
+[01:31:23.182] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[01:31:23.182] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[01:31:24.485] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[01:31:24.485] Server  LOG     [API SPOT] Params: query=福岡, type=cafe, genreCode=
+[01:31:24.486] Server  LOG     [API] HotPepper: keyword=福岡 カフェ, genre=G014
+[01:31:25.272] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[01:31:25.272] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[01:31:25.272] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[01:31:31.774] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[01:31:31.775] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[01:31:31.775] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[01:31:32.077] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[01:31:32.077] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[01:31:32.078] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[01:31:51.007] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch&genreCode=G006
+[01:31:51.007] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=G006
+[01:31:51.008] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=G006
+[01:32:09.940] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch&genreCode=G007
+[01:32:09.941] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=G007
+[01:32:09.941] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=G007
+[01:32:12.242] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch&genreCode=G009
+[01:32:12.243] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=G009
+[01:32:12.243] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=G009
+[01:32:24.244] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch&genreCode=G006
+[01:32:24.244] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=G006
+[01:32:24.244] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=G006
+[01:32:28.321] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[01:32:28.321] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[01:32:28.321] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[01:32:28.587] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[01:32:28.587] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[01:32:28.588] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[01:32:45.713] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch&genreCode=G014
+[01:32:45.713] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=G014
+[01:32:45.713] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=G014
+[01:33:34.688] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3&type=wish
+[01:33:34.688] Server  LOG     [API SPOT] Params: query=ジンギスカン, type=wish, genreCode=
+[01:33:35.406] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3&type=wish
+[01:33:35.407] Server  LOG     [API SPOT] Params: query=ジンギスカン, type=wish, genreCode=
+[01:33:35.912] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=sight
+[01:33:35.912] Server  LOG     [API SPOT] Params: query=北海道, type=sight, genreCode=
+[01:33:36.381] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=sight
+[01:33:36.381] Server  LOG     [API SPOT] Params: query=北海道, type=sight, genreCode=
+[01:33:36.884] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[01:33:36.884] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[01:33:36.884] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[01:33:37.347] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[01:33:37.348] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[01:33:37.348] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[01:33:37.689] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:33:37.689] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:33:37.690] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:33:37.887] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:33:37.888] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:33:37.888] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:33:47.580] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=dinner
+[01:33:47.580] Server  LOG     [API SPOT] Params: query=北海道, type=dinner, genreCode=
+[01:33:47.580] Server  LOG     [API] HotPepper: keyword=北海道 ディナー, genre=all
+[01:33:47.882] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=dinner
+[01:33:47.883] Server  LOG     [API SPOT] Params: query=北海道, type=dinner, genreCode=
+[01:33:47.883] Server  LOG     [API] HotPepper: keyword=北海道 ディナー, genre=all
+[01:34:41.392] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3&type=wish
+[01:34:41.393] Server  LOG     [API SPOT] Params: query=ジンギスカン, type=wish, genreCode=
+[01:34:41.979] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3&type=wish
+[01:34:41.979] Server  LOG     [API SPOT] Params: query=ジンギスカン, type=wish, genreCode=
+[01:34:42.481] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=sight
+[01:34:42.481] Server  LOG     [API SPOT] Params: query=北海道, type=sight, genreCode=
+[01:34:42.954] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=sight
+[01:34:42.954] Server  LOG     [API SPOT] Params: query=北海道, type=sight, genreCode=
+[01:34:43.454] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[01:34:43.454] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[01:34:43.454] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[01:34:43.975] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[01:34:43.975] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[01:34:43.975] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[01:34:44.247] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:34:44.247] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:34:44.247] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:34:44.517] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:34:44.517] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:34:44.517] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:37:55.786] Server  LOG     ✓ Compiled in 497ms
+[01:37:55.854] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[01:37:55.855] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[01:37:56.693] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[01:37:56.695] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[01:37:57.119] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[01:37:57.119] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[01:37:57.193] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[01:37:57.193] Server  LOG     [API SPOT] Params: query=福岡, type=cafe, genreCode=
+[01:37:57.194] Server  LOG     [API] HotPepper: keyword=福岡 カフェ, genre=G014
+[01:37:57.624] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[01:37:57.625] Server  LOG     [API SPOT] Params: query=福岡, type=cafe, genreCode=
+[01:37:57.625] Server  LOG     [API] HotPepper: keyword=福岡 カフェ, genre=G014
+[01:37:57.926] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[01:37:57.926] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[01:37:57.927] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[01:37:58.045] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[01:37:58.046] Server  LOG     [API SPOT] Params: query=福岡, type=cafe, genreCode=
+[01:37:58.046] Server  LOG     [API] HotPepper: keyword=福岡 カフェ, genre=G014
+[01:37:58.171] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[01:37:58.172] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[01:37:58.172] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[01:37:58.595] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[01:37:58.595] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[01:37:58.595] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[01:42:12.144] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93+%E3%81%84%E3%81%A1%E3%81%94&type=lunch
+[01:42:12.144] Server  LOG     [API SPOT] Params: query=北海道 いちご, type=lunch, genreCode=
+[01:42:12.144] Server  LOG     [API] HotPepper: keyword=北海道 いちご ランチ, genre=all
+[01:42:12.398] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93+%E3%81%84%E3%81%A1%E3%81%94&type=lunch
+[01:42:12.398] Server  LOG     [API SPOT] Params: query=北海道 いちご, type=lunch, genreCode=
+[01:42:12.398] Server  LOG     [API] HotPepper: keyword=北海道 いちご ランチ, genre=all
+[01:42:12.899] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=sight
+[01:42:12.899] Server  LOG     [API SPOT] Params: query=北海道, type=sight, genreCode=
+[01:42:13.723] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=sight
+[01:42:13.723] Server  LOG     [API SPOT] Params: query=北海道, type=sight, genreCode=
+[01:42:14.225] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[01:42:14.226] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[01:42:14.226] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[01:42:14.639] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[01:42:14.639] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[01:42:14.640] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[01:42:14.797] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:42:14.798] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:42:14.798] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:42:15.188] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:42:15.188] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:42:15.188] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:42:35.933] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[01:42:35.935] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[01:42:35.936] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[01:42:36.206] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[01:42:36.207] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[01:42:36.207] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[01:43:02.460] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93+%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3&type=lunch
+[01:43:02.460] Server  LOG     [API SPOT] Params: query=北海道 ジンギスカン, type=lunch, genreCode=
+[01:43:02.460] Server  LOG     [API] HotPepper: keyword=北海道 ジンギスカン ランチ, genre=all
+[01:43:02.697] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93+%E3%82%B8%E3%83%B3%E3%82%AE%E3%82%B9%E3%82%AB%E3%83%B3&type=lunch
+[01:43:02.697] Server  LOG     [API SPOT] Params: query=北海道 ジンギスカン, type=lunch, genreCode=
+[01:43:02.697] Server  LOG     [API] HotPepper: keyword=北海道 ジンギスカン ランチ, genre=all
+[01:43:03.198] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=sight
+[01:43:03.198] Server  LOG     [API SPOT] Params: query=北海道, type=sight, genreCode=
+[01:43:03.741] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=sight
+[01:43:03.742] Server  LOG     [API SPOT] Params: query=北海道, type=sight, genreCode=
+[01:43:04.246] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[01:43:04.246] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[01:43:04.246] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[01:43:04.803] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:43:04.804] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:43:04.804] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:43:04.811] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[01:43:04.811] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[01:43:04.812] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[01:43:05.475] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:43:05.475] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:43:05.475] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:43:14.836] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:43:14.837] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:43:14.837] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:43:15.081] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:43:15.081] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:43:15.082] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:43:25.339] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:43:25.339] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:43:25.339] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:43:25.525] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:43:25.525] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:43:25.525] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:43:25.568] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[01:43:25.568] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[01:43:25.568] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[01:45:47.298] Server  LOG     ✓ Compiled in 186ms
+[01:45:47.319] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[01:45:47.319] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[01:45:48.656] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[01:45:48.656] Server  LOG     [API SPOT] Params: query=福岡, type=cafe, genreCode=
+[01:45:48.660] Server  LOG     [API] HotPepper: keyword=福岡 カフェ, genre=G014
+[01:45:49.484] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[01:45:49.484] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[01:45:49.485] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[01:46:20.814] Server  LOG     ✓ Compiled in 69ms
+[01:48:12.699] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[01:48:12.701] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[01:48:14.013] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[01:48:14.013] Server  LOG     [API SPOT] Params: query=福岡, type=cafe, genreCode=
+[01:48:14.014] Server  LOG     [API] HotPepper: keyword=福岡 カフェ, genre=G014
+[01:48:14.696] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[01:48:14.696] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[01:48:14.697] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[01:49:06.191] Server  LOG     ✓ Compiled in 195ms
+[01:49:06.298] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[01:49:06.299] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[01:49:07.481] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[01:49:07.481] Server  LOG     [API SPOT] Params: query=福岡, type=cafe, genreCode=
+[01:49:07.481] Server  LOG     [API] HotPepper: keyword=福岡 カフェ, genre=G014
+[01:49:08.264] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[01:49:08.264] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[01:49:08.264] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[01:49:44.609] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=event
+[01:49:44.610] Server  LOG     [API SPOT] Params: query=福岡, type=event, genreCode=
+[02:00:46.133] Server  LOG     ✓ Compiled in 83ms
+[02:02:27.811] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1+%E5%90%8D%E7%89%A9+%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%B0%E3%83%AB%E3%83%A1&type=lunch
+[02:02:27.811] Server  LOG     [API SPOT] Params: query=岡山 名物 ご当地グルメ, type=lunch, genreCode=
+[02:02:27.811] Server  LOG     [API] HotPepper: keyword=岡山 名物 ご当地グルメ ランチ, genre=all
+[02:02:28.869] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1+%E5%90%8D%E7%89%A9+%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%B0%E3%83%AB%E3%83%A1&type=lunch
+[02:02:28.869] Server  LOG     [API SPOT] Params: query=岡山 名物 ご当地グルメ, type=lunch, genreCode=
+[02:02:28.870] Server  LOG     [API] HotPepper: keyword=岡山 名物 ご当地グルメ ランチ, genre=all
+[02:02:29.373] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=sight
+[02:02:29.373] Server  LOG     [API SPOT] Params: query=岡山, type=sight, genreCode=
+[02:02:30.026] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=sight
+[02:02:30.026] Server  LOG     [API SPOT] Params: query=岡山, type=sight, genreCode=
+[02:02:30.531] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=cafe
+[02:02:30.532] Server  LOG     [API SPOT] Params: query=岡山, type=cafe, genreCode=
+[02:02:30.532] Server  LOG     [API] HotPepper: keyword=岡山 カフェ, genre=G014
+[02:02:30.992] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=cafe
+[02:02:30.993] Server  LOG     [API SPOT] Params: query=岡山, type=cafe, genreCode=
+[02:02:30.993] Server  LOG     [API] HotPepper: keyword=岡山 カフェ, genre=G014
+[02:02:31.155] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=lunch
+[02:02:31.155] Server  LOG     [API SPOT] Params: query=岡山, type=lunch, genreCode=
+[02:02:31.155] Server  LOG     [API] HotPepper: keyword=岡山 ランチ, genre=all
+[02:02:31.538] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=lunch
+[02:02:31.538] Server  LOG     [API SPOT] Params: query=岡山, type=lunch, genreCode=
+[02:02:31.539] Server  LOG     [API] HotPepper: keyword=岡山 ランチ, genre=all
+[02:03:14.729] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1+%E5%90%8D%E7%89%A9+%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%B0%E3%83%AB%E3%83%A1&type=lunch
+[02:03:14.730] Server  LOG     [API SPOT] Params: query=岡山 名物 ご当地グルメ, type=lunch, genreCode=
+[02:03:14.730] Server  LOG     [API] HotPepper: keyword=岡山 名物 ご当地グルメ ランチ, genre=all
+[02:03:15.554] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1+%E5%90%8D%E7%89%A9+%E3%81%94%E5%BD%93%E5%9C%B0%E3%82%B0%E3%83%AB%E3%83%A1&type=lunch
+[02:03:15.554] Server  LOG     [API SPOT] Params: query=岡山 名物 ご当地グルメ, type=lunch, genreCode=
+[02:03:15.555] Server  LOG     [API] HotPepper: keyword=岡山 名物 ご当地グルメ ランチ, genre=all
+[02:03:16.060] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=sight
+[02:03:16.060] Server  LOG     [API SPOT] Params: query=岡山, type=sight, genreCode=
+[02:03:16.612] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=sight
+[02:03:16.613] Server  LOG     [API SPOT] Params: query=岡山, type=sight, genreCode=
+[02:03:17.115] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=cafe
+[02:03:17.115] Server  LOG     [API SPOT] Params: query=岡山, type=cafe, genreCode=
+[02:03:17.115] Server  LOG     [API] HotPepper: keyword=岡山 カフェ, genre=G014
+[02:03:17.576] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=cafe
+[02:03:17.576] Server  LOG     [API SPOT] Params: query=岡山, type=cafe, genreCode=
+[02:03:17.576] Server  LOG     [API] HotPepper: keyword=岡山 カフェ, genre=G014
+[02:03:17.685] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=lunch
+[02:03:17.685] Server  LOG     [API SPOT] Params: query=岡山, type=lunch, genreCode=
+[02:03:17.685] Server  LOG     [API] HotPepper: keyword=岡山 ランチ, genre=all
+[02:03:18.131] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=lunch
+[02:03:18.131] Server  LOG     [API SPOT] Params: query=岡山, type=lunch, genreCode=
+[02:03:18.131] Server  LOG     [API] HotPepper: keyword=岡山 ランチ, genre=all
+[02:04:02.624] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1+%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%BB%E3%83%95%E3%83%AC%E3%83%B3%E3%83%81&type=cafe
+[02:04:02.625] Server  LOG     [API SPOT] Params: query=岡山 イタリアン・フレンチ, type=cafe, genreCode=
+[02:04:02.625] Server  LOG     [API] HotPepper: keyword=岡山 イタリアン・フレンチ カフェ, genre=G014
+[02:04:03.409] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1+%E3%82%A4%E3%82%BF%E3%83%AA%E3%82%A2%E3%83%B3%E3%83%BB%E3%83%95%E3%83%AC%E3%83%B3%E3%83%81&type=cafe
+[02:04:03.409] Server  LOG     [API SPOT] Params: query=岡山 イタリアン・フレンチ, type=cafe, genreCode=
+[02:04:03.409] Server  LOG     [API] HotPepper: keyword=岡山 イタリアン・フレンチ カフェ, genre=G014
+[02:04:12.259] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=sight
+[02:04:12.260] Server  LOG     [API SPOT] Params: query=岡山, type=sight, genreCode=
+[02:04:12.849] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=sight
+[02:04:12.849] Server  LOG     [API SPOT] Params: query=岡山, type=sight, genreCode=
+[02:04:17.977] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1+%E7%84%BC%E8%82%89%E3%83%BB%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3&type=dinner
+[02:04:17.977] Server  LOG     [API SPOT] Params: query=岡山 焼肉・ホルモン, type=dinner, genreCode=
+[02:04:17.977] Server  LOG     [API] HotPepper: keyword=岡山 焼肉・ホルモン ディナー, genre=all
+[02:04:18.728] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1+%E7%84%BC%E8%82%89%E3%83%BB%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3&type=dinner
+[02:04:18.729] Server  LOG     [API SPOT] Params: query=岡山 焼肉・ホルモン, type=dinner, genreCode=
+[02:04:18.729] Server  LOG     [API] HotPepper: keyword=岡山 焼肉・ホルモン ディナー, genre=all
+[02:04:26.936] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=dinner&genreCode=G006
+[02:04:26.936] Server  LOG     [API SPOT] Params: query=岡山, type=dinner, genreCode=G006
+[02:04:26.936] Server  LOG     [API] HotPepper: keyword=岡山 ディナー, genre=G006
+[02:04:29.670] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1+%E7%84%BC%E8%82%89%E3%83%BB%E3%83%9B%E3%83%AB%E3%83%A2%E3%83%B3&type=dinner
+[02:04:29.670] Server  LOG     [API SPOT] Params: query=岡山 焼肉・ホルモン, type=dinner, genreCode=
+[02:04:29.670] Server  LOG     [API] HotPepper: keyword=岡山 焼肉・ホルモン ディナー, genre=all
+[02:04:32.368] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=dinner&genreCode=G004
+[02:04:32.369] Server  LOG     [API SPOT] Params: query=岡山, type=dinner, genreCode=G004
+[02:04:32.370] Server  LOG     [API] HotPepper: keyword=岡山 ディナー, genre=G004
+[02:04:35.122] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=dinner&genreCode=G007
+[02:04:35.123] Server  LOG     [API SPOT] Params: query=岡山, type=dinner, genreCode=G007
+[02:04:35.123] Server  LOG     [API] HotPepper: keyword=岡山 ディナー, genre=G007
+[02:04:36.320] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=dinner&genreCode=G009
+[02:04:36.321] Server  LOG     [API SPOT] Params: query=岡山, type=dinner, genreCode=G009
+[02:04:36.321] Server  LOG     [API] HotPepper: keyword=岡山 ディナー, genre=G009
+[02:04:38.087] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=dinner&genreCode=G014
+[02:04:38.089] Server  LOG     [API SPOT] Params: query=岡山, type=dinner, genreCode=G014
+[02:04:38.089] Server  LOG     [API] HotPepper: keyword=岡山 ディナー, genre=G014
+[02:04:41.903] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=dinner&genreCode=G009
+[02:04:41.904] Server  LOG     [API SPOT] Params: query=岡山, type=dinner, genreCode=G009
+[02:04:41.904] Server  LOG     [API] HotPepper: keyword=岡山 ディナー, genre=G009
+[02:04:42.956] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=dinner&genreCode=G014
+[02:04:42.956] Server  LOG     [API SPOT] Params: query=岡山, type=dinner, genreCode=G014
+[02:04:42.956] Server  LOG     [API] HotPepper: keyword=岡山 ディナー, genre=G014
+[02:04:45.488] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=dinner&genreCode=G008
+[02:04:45.488] Server  LOG     [API SPOT] Params: query=岡山, type=dinner, genreCode=G008
+[02:04:45.488] Server  LOG     [API] HotPepper: keyword=岡山 ディナー, genre=G008
+[02:04:48.554] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=dinner&genreCode=G017
+[02:04:48.555] Server  LOG     [API SPOT] Params: query=岡山, type=dinner, genreCode=G017
+[02:04:48.555] Server  LOG     [API] HotPepper: keyword=岡山 ディナー, genre=G017
+[02:04:50.649] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=dinner&genreCode=G009
+[02:04:50.649] Server  LOG     [API SPOT] Params: query=岡山, type=dinner, genreCode=G009
+[02:04:50.650] Server  LOG     [API] HotPepper: keyword=岡山 ディナー, genre=G009
+[02:04:57.389] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=sight
+[02:04:57.389] Server  LOG     [API SPOT] Params: query=岡山, type=sight, genreCode=
+[02:04:57.937] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%B2%A1%E5%B1%B1&type=sight
+[02:04:57.937] Server  LOG     [API SPOT] Params: query=岡山, type=sight, genreCode=
+[02:08:00.757] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:08:00.870] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[02:08:00.871] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[02:08:01.976] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[02:08:01.977] Server  LOG     [API SPOT] Params: query=福岡, type=cafe, genreCode=
+[02:08:01.977] Server  LOG     [API] HotPepper: keyword=福岡 カフェ, genre=G014
+[02:08:02.786] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[02:08:02.787] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[02:08:02.787] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[02:10:58.223] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[02:10:58.224] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[02:11:44.759] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[02:11:44.760] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[02:12:25.788] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[02:12:25.788] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[02:13:46.442] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:14:50.377] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=local+food&type=wish
+[02:14:50.377] Server  LOG     [API SPOT] Params: query=local food, type=wish, genreCode=
+[02:14:51.305] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=local+food&type=wish
+[02:14:51.306] Server  LOG     [API SPOT] Params: query=local food, type=wish, genreCode=
+[02:14:51.805] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1Fukuoka&type=sight
+[02:14:51.806] Server  LOG     [API SPOT] Params: query=福岡Fukuoka, type=sight, genreCode=
+[02:14:52.307] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1Fukuoka&type=sight
+[02:14:52.307] Server  LOG     [API SPOT] Params: query=福岡Fukuoka, type=sight, genreCode=
+[02:14:52.802] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1Fukuoka&type=cafe
+[02:14:52.803] Server  LOG     [API SPOT] Params: query=福岡Fukuoka, type=cafe, genreCode=
+[02:14:52.803] Server  LOG     [API] HotPepper: keyword=福岡Fukuoka カフェ, genre=G014
+[02:14:53.513] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1Fukuoka&type=cafe
+[02:14:53.514] Server  LOG     [API SPOT] Params: query=福岡Fukuoka, type=cafe, genreCode=
+[02:14:53.514] Server  LOG     [API] HotPepper: keyword=福岡Fukuoka カフェ, genre=G014
+[02:14:54.016] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1Fukuoka&type=lunch
+[02:14:54.016] Server  LOG     [API SPOT] Params: query=福岡Fukuoka, type=lunch, genreCode=
+[02:14:54.017] Server  LOG     [API] HotPepper: keyword=福岡Fukuoka ランチ, genre=all
+[02:14:54.552] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1Fukuoka&type=lunch
+[02:14:54.553] Server  LOG     [API SPOT] Params: query=福岡Fukuoka, type=lunch, genreCode=
+[02:14:54.553] Server  LOG     [API] HotPepper: keyword=福岡Fukuoka ランチ, genre=all
+[02:15:28.042] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1Fukuoka&type=dinner
+[02:15:28.042] Server  LOG     [API SPOT] Params: query=福岡Fukuoka, type=dinner, genreCode=
+[02:15:28.042] Server  LOG     [API] HotPepper: keyword=福岡Fukuoka ディナー, genre=all
+[02:15:28.885] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1Fukuoka&type=dinner
+[02:15:28.885] Server  LOG     [API SPOT] Params: query=福岡Fukuoka, type=dinner, genreCode=
+[02:15:28.886] Server  LOG     [API] HotPepper: keyword=福岡Fukuoka ディナー, genre=all
+[02:15:29.426] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1Fukuoka&type=dinner
+[02:15:29.427] Server  LOG     [API SPOT] Params: query=福岡Fukuoka, type=dinner, genreCode=
+[02:15:29.427] Server  LOG     [API] HotPepper: keyword=福岡Fukuoka ディナー, genre=all
+[02:17:00.338] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[02:17:00.340] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[02:18:51.050] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[02:18:51.050] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[02:20:03.280] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[02:20:03.280] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[02:20:18.408] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E6%9C%AD%E5%B9%8C&type=sight
+[02:20:18.408] Server  LOG     [API SPOT] Params: query=札幌, type=sight, genreCode=
+[02:21:30.693] Server  LOG     ✓ Compiled in 936ms
+[02:22:01.541] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[02:22:01.680] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=sight
+[02:22:01.681] Server  LOG     [API SPOT] Params: query=福岡, type=sight, genreCode=
+[02:22:04.734] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=cafe
+[02:22:04.734] Server  LOG     [API SPOT] Params: query=福岡, type=cafe, genreCode=
+[02:22:04.736] Server  LOG     [API] HotPepper: keyword=福岡 カフェ, genre=G014
+[02:22:05.570] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E7%A6%8F%E5%B2%A1&type=lunch
+[02:22:05.571] Server  LOG     [API SPOT] Params: query=福岡, type=lunch, genreCode=
+[02:22:05.572] Server  LOG     [API] HotPepper: keyword=福岡 ランチ, genre=all
+[02:27:44.015] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E6%9C%AD%E5%B9%8C%E6%99%82%E8%A8%88%E5%8F%B0%E3%81%AB%E3%81%84%E3%81%8D%E3%81%9F%E3%81%84&type=wish
+[02:27:44.015] Server  LOG     [API SPOT] Params: query=札幌時計台にいきたい, type=wish, genreCode=
+[02:27:44.806] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E6%9C%AD%E5%B9%8C%E6%99%82%E8%A8%88%E5%8F%B0%E3%81%AB%E3%81%84%E3%81%8D%E3%81%9F%E3%81%84&type=wish
+[02:27:44.806] Server  LOG     [API SPOT] Params: query=札幌時計台にいきたい, type=wish, genreCode=
+[02:27:45.306] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=sight
+[02:27:45.306] Server  LOG     [API SPOT] Params: query=北海道, type=sight, genreCode=
+[02:27:45.846] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=sight
+[02:27:45.846] Server  LOG     [API SPOT] Params: query=北海道, type=sight, genreCode=
+[02:27:46.348] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[02:27:46.349] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[02:27:46.349] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[02:27:46.818] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=cafe
+[02:27:46.819] Server  LOG     [API SPOT] Params: query=北海道, type=cafe, genreCode=
+[02:27:46.819] Server  LOG     [API] HotPepper: keyword=北海道 カフェ, genre=G014
+[02:27:47.054] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[02:27:47.054] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[02:27:47.054] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
+[02:27:47.363] Server  LOG     [API SPOT] Request received: http://localhost:3000/api/spots?keyword=%E5%8C%97%E6%B5%B7%E9%81%93&type=lunch
+[02:27:47.364] Server  LOG     [API SPOT] Params: query=北海道, type=lunch, genreCode=
+[02:27:47.364] Server  LOG     [API] HotPepper: keyword=北海道 ランチ, genre=all
